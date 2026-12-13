@@ -1,0 +1,25 @@
+PANDUAN ADUMEKANIK.RODAPEDIA.COM
+
+A. GITHUB (akun yang sama)
+1. + > New repository: adumekanik-rodapedia > Create.
+2. "uploading an existing file" > seret SEMUA ISI folder ini > Commit changes.
+
+B. CLOUDFLARE
+3. Workers & Pages > Create application > GitHub.
+   Jika repository belum muncul: tambahkan izin untuk adumekanik-rodapedia
+   (GitHub > Settings > Applications > Cloudflare Workers and Pages > Configure).
+4. Build command : node build.mjs
+   Deploy command: npx wrangler deploy
+   Matikan "Enable Preview builds" > Deploy.
+5. Tab Domains > Add Domain > rodapedia.com > subdomain: adumekanik
+
+C. MAKE (akun yang sama)
+6. Buat tab/Sheet baru: Topik, Kata_Kunci, dan kolom lain sama seperti Sheet blog.
+7. Scenario blog > menu titik tiga > Clone. Pada salinannya ganti:
+   - Google Sheets (kotak pertama dan terakhir): Sheet baru
+   - Gemini: isi kotak Text dengan PROMPT-GEMINI.txt
+   - GitHub: di URL ganti blog-rodapedia menjadi adumekanik-rodapedia
+8. Run once. Jika berhasil, jadwalkan 2x seminggu, baru aktifkan.
+
+D. GOOGLE
+9. Search Console: tambahkan https://adumekanik.rodapedia.com > Sitemaps: sitemap.xml
